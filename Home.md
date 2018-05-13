@@ -1,10 +1,12 @@
-## Local Part
+# Tauschbörse
 
 * Verwaltung der Sammlerstammdaten
 * Verwaltung der angebotenen und gesuchten Sticker
 * Abwicklung von Tauschgeschäften
 
 ----
+
+## Local Part
 
 Da die meisten Aktionen auf der Tauschbörse benutzerbezogen sind, ist immer eine Anmeldung erforderlich.
 
